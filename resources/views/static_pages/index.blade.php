@@ -1,0 +1,35 @@
+<?php
+// resources/views/static_pages/index.blade.php
+?>
+
+    <!doctype html>
+<html lang="{{ str_replace('-', '-', app()->getLocale()) }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Contact Us | {{ config('app.name', 'Laravel') }}</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.bunny.net" />
+    <link rel="stylesheet" href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600" />
+    <!-- Styles / Script -->
+    @if(file_exists(public_path('build/manifest.json'))
+        || file_exists(public_path('hot')))
+        @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @else
+        <style>
+            /* Styles */
+        </style>
+    @endif
+
+</head>
+<body>
+    <h1 class="text-4xl text-blue-500">
+        Contact Us
+    </h1>
+
+   
+</body>
+</html>
